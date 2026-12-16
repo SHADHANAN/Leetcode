@@ -1,11 +1,11 @@
 class Solution:
     def productExceptSelf(self, nums: list[int]) -> list[int]:
         n = len(nums)
-        res = [1] * n
+        res = []
 
         p = 1
         for i in range(n):
-            res[i] = p
+            res.append(p)
             p *= nums[i]
 
         p = 1
